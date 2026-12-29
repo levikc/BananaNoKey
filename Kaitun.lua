@@ -143,7 +143,7 @@ local function v26()
     v33.BorderColor3 = Color3.fromRGB(0, 0, 0)
     v33.BorderSizePixel = 0
     v33.Font = Enum.Font.FredokaOne
-    v33.Text = "3TN"
+    v33.Text = "Levi Hub"
     local v42 = Instance.new("UIStroke")
     v42.Parent = v33
     v42.Color = Color3.fromRGB(0, 0, 0)
